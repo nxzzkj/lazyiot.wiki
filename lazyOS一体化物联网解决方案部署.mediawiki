@@ -2,7 +2,7 @@
 IOCenter 是中心服务器的应用程序 IOStation 是采集站的应用程序，在该程序下包含三个exe可执行文件：IOManager.exe 采集站工程管理器,IOMonitor.exe负责采集站上的数据采集与转存，ScadaFlowDesign.exe是组态设计器。
 
 服务器端部署：
- 1 首先编译发布web端程序，发布工程中Scada.WebServer/UI/SCADA.Web,王者工程，将发布的文件拷贝到要部署的电脑或者是服务器上。
+ 1 首先编译发布web端程序，发布工程中Scada.WebServer/UI/SCADA.Web网站工程，将发布的文件拷贝到要部署的电脑或者是服务器上。
  2 在发布的电脑上安装iis7以上版本，.net4.5 版本，部署web工程
  3 打开部署电脑的web工程目录，在该目录下有ScadaCenterServer文件（如果没有请建立同名的文件夹），打开后将publish目录下的IOCenter文件里的所有文件拷贝到ScadaCenterServer文件夹内（全部拷贝）。
  4 设置ScadaCenterServer文件夹下的IOProject\IOCenterServer.station的权限，分配networkservices,eveny 权限给IOCenterServer.station文件。
